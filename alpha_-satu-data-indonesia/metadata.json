@@ -1,0 +1,8 @@
+{
+  "name": "Alpha: Satu Data Indonesia",
+  "description": "Platform informasi pusat komprehensif untuk Indonesia, mengintegrasikan data pemerintah real-time, pariwisata, kesehatan, dan wawasan harian yang didukung oleh Gemini AI canggih.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

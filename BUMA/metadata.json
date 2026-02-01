@@ -1,0 +1,6 @@
+
+{
+  "name": "SalesInsight AI",
+  "description": "Smart sales analysis platform that transforms your cashier CSV data into business insights using Granite AI. Predict stock shortages, analyze seasonal trends, and get smart bundling recommendations automatically.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,8 @@
+{
+  "name": "USEE Platform",
+  "description": "All-in-one AI platform for translation, content creation, legal drafting, and automated coding with multi-modal inputs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
